@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video player demo</title>
+    <style>
+        body{
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            padding-top: 20px;
+        }
+        div{
+            background-color: #555;
+            padding: 20px;
+            display: inline-block;
+        }
+        video-player{
+            height: 450px;
+            width: 800px;
+            --vp-error: "Failed to load video. Try another source or try again later.";
+        }
+    </style>
+    <script defer src="video-player.js"></script>
+</head>
+<body>
+    <div>
+        <video-player>
+            <source src="sources/source1.mp4" type="video/mp4" label="Source1">
+            <source src="sources/source2.mp4" type="video/mp4" label="Source2">
+            <source src="sources/source3.mp4" type="video/mp4" label="Source3">
+            <source src="broken.mp4" type="video/mp4" label="broken">
+            <track src="subtitles/English.vtt" kind="subtitles" srclang="en" label="English" default/>
+            <track src="subtitles/Romanian.vtt" kind="subtitles" srclang="ro" label="Romanian"/>
+            <track src="subtitles/Spanish.vtt" kind="subtitles" srclang="es" label="Spanish"/>
+        </video-player>
+    </div>
+</body>
+</html>
