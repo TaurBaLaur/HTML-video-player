@@ -16,7 +16,7 @@ or in your JS file:
 > The `video-player` element doesn't have the attributes, properties nor events of the classic video element, because I wanted to keep it as lightweight as possible. May add them if enough people request them.
 
 > [!NOTE]
-> If you want to report a bug, request a feature, etc., create an issue with the appropriate label. For bugs specify you OS, browser and describe the problem, attach a screenshot if it's the case.
+> If you want to report a bug, request a feature, etc., create an issue with the appropriate label. For bugs specify your OS, browser and describe the problem, attach a screenshot if it's the case.
 For features and improvements tell my why you want them.
 
 ## Shortcuts (when the video is selected/currently active)
